@@ -1,8 +1,8 @@
 import webview
 
 # Konfigurasi Utama
-URL_UJIAN = "https://simcantiq.my.id/ujian/"
-JUDUL_APP = "Exambro SIMCANTIG"
+URL_UJIAN = "http://192.168.1.201/moodle"
+JUDUL_APP = "SORA 1"
 KODE_KELUAR = "12345"
 
 # Variabel untuk menampung ketikan
