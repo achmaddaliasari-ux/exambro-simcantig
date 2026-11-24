@@ -1,7 +1,7 @@
 import webview
 
 # Konfigurasi Utama
-URL_UJIAN = "http://192.168.1.201/moodle"
+URL_UJIAN = "http://192.168.1.206/moodle"
 JUDUL_APP = "SORA 1"
 KODE_KELUAR = "12345"
 
