@@ -1,8 +1,8 @@
 import webview
 
 # Konfigurasi Utama
-URL_UJIAN = "http://192.168.1.206/moodle"
-JUDUL_APP = "SORA 1"
+URL_UJIAN = "https://inovasispindi.com/ujian/"
+JUDUL_APP = "EXAMBRO SPINDI MAGIC"
 KODE_KELUAR = "12345"
 
 # Variabel untuk menampung ketikan
