@@ -1,8 +1,8 @@
 import webview
 
 # Konfigurasi Utama
-URL_UJIAN = "https://inovasispindi.com/ujian/"
-JUDUL_APP = "EXAMBRO SPINDI MAGIC"
+URL_UJIAN = "https://simcantiq.my.id/asesmencantig/"
+JUDUL_APP = "EXAMBRO SIMCANTIG"
 KODE_KELUAR = "12345"
 
 # Variabel untuk menampung ketikan
